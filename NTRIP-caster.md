@@ -32,6 +32,18 @@ encoder_password SuperEnc123
 
 /BASE:rover:Secret123
 
+### edit clients
+
+cat > /home/base/ntripcaster/ntripcaster/conf/ntripcaster.conf << 'EOF'
+rp_email kraft2k@yandex.ru
+server_name localhost
+port 2101
+
+encoder_password p
+/BASE:test:123
+EOF
+
+
 cat sourcetable.dat
 CAS;10.0.0.4;2101;NtripCaster;Private;0;RUS;56.26770;38.13050;http://10.0.0.4:2101/
 STR;BASE;Neftyanik_SP;RTCM 3.2;;2;GPS+GLO+GAL+BDS;NET;RUS;56.26770;38.13050;0;0;NTRIP;none;B;N;0;;
