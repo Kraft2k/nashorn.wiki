@@ -18,11 +18,10 @@ docker run -d --name ntripcaster --restart unless-stopped \
   -v ~/ntripcaster/ntripcaster/logs:/usr/local/ntripcaster/logs \
   ntripcaster
 
-cat cat ntripcaster.conf
+cat ntripcaster.conf
 
 rp_email kraft2k@yandex.ru
 
-server_url http://10.0.0.4:2101
 
 server_name localhost
 
@@ -42,6 +41,8 @@ port 2101
 encoder_password p
 /BASE:test:123
 EOF
+
+________________________________________________________
 
 
 cat sourcetable.dat
