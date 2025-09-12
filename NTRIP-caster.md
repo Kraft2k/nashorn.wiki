@@ -1,4 +1,4 @@
-# Only for one client tcp
+# Only for one client on tcp
 
 ### on server:
 
