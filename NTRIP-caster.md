@@ -60,5 +60,9 @@ CAS;10.0.0.4;2101;NtripCaster;Private;0;RUS;56.26770;38.13050;http://10.0.0.4:21
 STR;BASE;Neftyanik_SP;RTCM 3.2;;2;GPS+GLO+GAL+BDS;NET;RUS;56.26770;38.13050;0;0;NTRIP;none;B;N;0;;
 
 
+-----------------------------------------------------------------
 
+### Translate RTCM3 from ublox to NTRIP CASTER
+
+sudo /usr/local/bin/ntrip_push_watch.py
 
