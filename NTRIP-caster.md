@@ -8,15 +8,25 @@ str2str   -in  serial://ttyACM1:115200#rtcm3   -out tcpsvr://:2101
 
 str2str -in tcpcli://10.0.0.3:2101
 
-### NTRIP caster
+# NTRIP caster
+
+### Remove 
 
 docker rm -f ntripcaster 2>/dev/null
+
+### Run
 
 docker run -d --name ntripcaster --restart unless-stopped \
   --network host \
   -v ~/ntripcaster/ntripcaster/conf:/usr/local/ntripcaster/conf:ro \
   -v ~/ntripcaster/ntripcaster/logs:/usr/local/ntripcaster/logs \
   ntripcaster
+
+### watch logs
+
+docker logs -f ntripcaster
+
+---------------------------------------------
 
 ### cat ntripcaster.conf
 
@@ -49,9 +59,6 @@ ________________________________________________________
 CAS;10.0.0.4;2101;NtripCaster;Private;0;RUS;56.26770;38.13050;http://10.0.0.4:2101/
 STR;BASE;Neftyanik_SP;RTCM 3.2;;2;GPS+GLO+GAL+BDS;NET;RUS;56.26770;38.13050;0;0;NTRIP;none;B;N;0;;
 
-### watch logs
-
-docker logs -f ntripcaster
 
 
 
