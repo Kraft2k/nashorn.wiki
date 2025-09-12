@@ -1,3 +1,8 @@
+
+### Tepm of cpu raspi
+
+cat /sys/class/thermal/thermal_zone0/temp
+
 ### Install 
 
 git clone https://github.com/RobotX-Workshops/ros2-system-health.git
