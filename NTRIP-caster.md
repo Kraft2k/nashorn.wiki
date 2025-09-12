@@ -18,18 +18,17 @@ docker run -d --name ntripcaster --restart unless-stopped \
   -v ~/ntripcaster/ntripcaster/logs:/usr/local/ntripcaster/logs \
   ntripcaster
 
-cat ntripcaster.conf
+### cat ntripcaster.conf
 
 rp_email kraft2k@yandex.ru
-
 
 server_name localhost
 
 port 2101
 
-encoder_password SuperEnc123
+encoder_password p
 
-/BASE:rover:Secret123
+/BASE:rover:123
 
 ### edit clients
 
