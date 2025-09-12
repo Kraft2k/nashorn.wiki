@@ -1,4 +1,4 @@
-# Only for one client on tcp
+# RTCM3 only for one client on tcp
 
 ### on server:
 
