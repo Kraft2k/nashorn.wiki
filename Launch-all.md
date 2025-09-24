@@ -18,6 +18,12 @@ sudo str2str -t 3 \
 ros2 launch ublox_gps ublox_gps_node-launch.py
 
 
+### RUN All GNSS stack (ublox_gps + NTRIP + ESF + F9R state) with launch file
+
+export NTRIP_PASSWORD='......'   
+ros2 launch gnss_aggregator f9r_full.launch.py caster:=10.0.0.4 mount:=BASE user:=rover
+
+
 ### Watching FPV image
 
 rtsp://192.168.144.25:8554/main.264
