@@ -18,14 +18,16 @@ sudo str2str -t 3 \
 ros2 launch ublox_gps ublox_gps_node-launch.py
 
 
-### RUN All GNSS stack (ublox_gps + NTRIP + ESF + F9R state) with launch file
+### Launch  all GNSS stack (ublox_gps + NTRIP + ESF + F9R state) with launch file
 
 export NTRIP_PASSWORD='......'   
 ros2 launch gnss_aggregator f9r_full.launch.py caster:=10.0.0.4 mount:=BASE user:=rover
 
-gnss_stack.service 
+### Run GNSS stack (ublox_gps + NTRIP + ESF + F9R state) gnss_stack.service (ENABLE)
 
 ublox_gps + NTRIP + ESF + F9R state
+
+### Watch logs of gnss_stack.service
 
 journalctl -u gnss_stack.service -f
 
