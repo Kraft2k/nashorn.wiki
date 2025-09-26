@@ -23,6 +23,11 @@ ros2 launch ublox_gps ublox_gps_node-launch.py
 export NTRIP_PASSWORD='......'   
 ros2 launch gnss_aggregator f9r_full.launch.py caster:=10.0.0.4 mount:=BASE user:=rover
 
+gnss_stack.service 
+
+ublox_gps + NTRIP + ESF + F9R state
+
+journalctl -u gnss_stack.service -f
 
 ### Watching FPV image
 
