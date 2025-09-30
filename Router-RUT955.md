@@ -1,3 +1,7 @@
+# FW version: RUT9XX_R_00.06.08.6 
+
+
+
 ### Быстрая проверка сети 
 
 ip addr show wwan0 | sed -n '1,10p'
