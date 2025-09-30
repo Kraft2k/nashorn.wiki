@@ -26,6 +26,13 @@ docker run -d --name ntripcaster --restart unless-stopped \
 
 docker logs -f ntripcaster
 
+
+docker logs -f --since 2h ntripcaster
+
+
+docker logs --since '2025-09-28T00:00:00+02:00' \
+            --until '2025-09-29T00:00:00+02:00' ntripcaster
+
 ---------------------------------------------
 
 ### cat ntripcaster.conf
