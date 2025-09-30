@@ -11,3 +11,7 @@ ip route | head -n 10
 curl -I https://1.1.1.1
 
 curl -I https://example.com
+
+### Input/Output
+
+https://wiki.teltonika-networks.com/view/RUT955_Input/Output
