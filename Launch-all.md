@@ -25,9 +25,10 @@ ros2 launch gnss_aggregator f9r_full.launch.py caster:=10.0.0.4 mount:=BASE user
 
 ### Run GNSS stack (ublox_gps + NTRIP + ESF + F9R state) gnss_stack.service (ENABLE)
 
+ublox_gps + NTRIP + ESF + F9R state
+
 ### Run f9r_state_stabilizer
 
-ublox_gps + NTRIP + ESF + F9R state
 ros2 run gnss_aggregator f9r_state_stabilizer --ros-args \
   -p in_topic:=/gps_f9r/state \
   -p out_topic:=/gps_f9r/state_stable \
