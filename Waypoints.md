@@ -11,6 +11,9 @@ PARAMS=/home/orangepi/ros2_ws/src/gnss_waypoints_nav/config/nav2_params.yaml
 ros2 launch nav2_bringup navigation_launch.py params_file:=$PARAMS
 
 
+---------------------------------------------------------------------------
+
+
 ### Start full stack
 
 ros2 launch gnss_waypoints_nav full_stack.launch.py \
