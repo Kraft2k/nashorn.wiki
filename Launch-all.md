@@ -2,7 +2,17 @@
 
 ros2 launch rplidar_ros rplidar_s2_launch.py
 
+### Run ROS2 Node
+
 ros2 run mobile_base_unit mobile_base
+
+### Mobile base service
+
+sudo systemctl start mobile_base.service
+
+### Watch logs
+
+sudo journalctl -u mobile_base.service
 
 
 ### on orange pi
