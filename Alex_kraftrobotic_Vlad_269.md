@@ -13,4 +13,6 @@ docker restart caster_ntrip
 
 docker compose up -d --build --force-recreate ntrip_caster
 
+docker compose build --no-cache ntrip_caster
+
 docker logs -f caster_ntrip
