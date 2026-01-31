@@ -16,3 +16,7 @@ docker compose up -d --build --force-recreate ntrip_caster
 docker compose build --no-cache ntrip_caster
 
 docker logs -f caster_ntrip
+
+cd /opt/kraftrobotics/catmar_ntrip_caster/ntrip_caster/logs
+
+tail -f caster.log
