@@ -19,4 +19,6 @@ docker logs -f caster_ntrip
 
 cd /opt/kraftrobotics/catmar_ntrip_caster/ntrip_caster/logs
 
+tail -f /opt/kraftrobotics/catmar_ntrip_caster/ntrip_caster/logs/caster.log
+
 tail -f caster.log
